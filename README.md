@@ -6,6 +6,8 @@ Siguiendo el [repositorio de Pitt CSC & Simplify](https://github.com/SimplifyJob
 
 🙏 **¡Contribuye enviando un [issue](https://github.com/Proyecto-Nutria/MX-FTE/issues/new/choose)! Revisa las pautas para las contribuciones [aquí](./CONTRIBUTING.md)** 🙏
 
+También puedes [buscar y filtrar las vacantes de este repositorio en openings.dev](https://openings.dev/communities/Proyecto-Nutria/MX-FTE). Cada resultado enlaza al issue original, donde están los detalles actualizados y las instrucciones para postularte.
+
 > Para internships revisa [Internships 2024](https://github.com/Proyecto-Nutria/MX-Internships).
 
 ---
